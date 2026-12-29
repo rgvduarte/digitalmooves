@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Mooves Agency: monte o seu evento</title>
+<meta name="description" content="Monte o seu evento hora a hora, veja a estimativa e peça proposta. Eventos de empresa, team building e programação para hotéis em Lisboa, Cascais e Algarve.">
+<meta name="author" content="Gonçalo Duarte">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://digitalmoovesagency.com/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:site_name" content="Digital Mooves Agency">
+<meta property="og:title" content="Digital Mooves Agency: monte o seu evento"><meta property="og:description" content="Monte o seu evento hora a hora, veja a estimativa e peça proposta. Eventos de empresa, team building e programação para hotéis em Lisboa, Cascais e Algarve.">
+<meta property="og:url" content="https://rgvduarte.github.io/digitalmooves/"><meta property="og:image" content="https://rgvduarte.github.io/digitalmooves/img/partilha.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Rooftop com pessoas, música ao vivo e a ponte ao fundo, ao anoitecer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icone-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://digitalmoovesagency.com/#org", "name": "Digital Mooves Agency", "url": "https://digitalmoovesagency.com/", "logo": "https://rgvduarte.github.io/digitalmooves/img/icone-512.png", "email": "geral@digitalmoovesagency.com", "telephone": "+351931119679", "foundingDate": "2024", "founder": {"@type": "Person", "name": "Gustavo Galhardo"}, "areaServed": ["Lisboa", "Cascais", "Algarve"], "sameAs": ["https://www.instagram.com/digital_mooves_agency/"]}, {"@type": "WebSite", "name": "Digital Mooves Agency", "url": "https://digitalmoovesagency.com/", "inLanguage": "pt-PT", "author": {"@type": "Person", "name": "Gonçalo Duarte"}, "publisher": {"@id": "https://digitalmoovesagency.com/#org"}}]}</script>
+</head>
+<body>
+<a class="salto" href="#conteudo">Saltar para o conteúdo</a>
+<header class="topo"><div class="dentro vidro">
+<a class="marca" href="index.html"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M1 26L10 3L16 15L22 3L31 26H24L21 16L16 26L11 16L8 26Z" fill="#ff6b4a"/></svg>Digital Mooves</a>
+<nav aria-label="Principal"><a href="index.html#empresas">Empresas</a><a href="index.html#espacos">Hotéis e restaurantes</a><a href="index.html#vip">Áreas VIP</a><a href="artistas.html">Artistas</a><a href="parcerias.html">Parcerias</a></nav>
+<a class="botao" href="#plano">Pedir proposta</a>
+<details class="menu"><summary>Menu</summary><ul><li><a href="index.html#empresas">Empresas</a></li><li><a href="index.html#espacos">Hotéis e restaurantes</a></li><li><a href="index.html#vip">Áreas VIP</a></li><li><a href="artistas.html">Artistas</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></details>
+</div></header>
+<main id="conteudo">
+<section class="heroi" data-texto="claro">
+<div class="ceu"><div class="cena" id="cena" role="img" aria-label="Ilustração do evento: um terraço com pessoas, música e a paisagem da zona escolhida"></div>
+<div class="texto"><h1>Monte o seu evento. Nós tratamos do resto.</h1><p>Eventos para empresas, hotéis e restaurantes em Lisboa, Cascais e Algarve.</p></div></div>
+<form class="painel vidro fumado escuro" id="painel" onsubmit="return false"><div class="dentro">
+<div class="relogio"><output id="agora-h" for="hora">20h</output><input type="range" id="hora" min="14.5" max="23.5" step="0.05" value="20" aria-label="Hora do evento"><p class="agora" id="agora-t">Mexa na hora e veja o evento a acontecer.</p><a class="botao" href="#plano">Ver o meu plano</a></div>
+<div class="escolhas">
+<fieldset><legend>O que quer fazer?</legend><div class="op" id="op-t"></div></fieldset>
+<div class="n"><label class="rotulo" for="n">Pessoas: <b id="n-txt">80</b></label><input type="range" id="n" min="0" max="100" value="38"></div>
+<div><label class="rotulo" for="op-z">Onde?</label><select id="op-z" name="z"></select></div>
+<div><label class="rotulo" for="op-v">Que ambiente?</label><select id="op-v" name="v"></select></div>
+</div></div></form>
+</section>
+
+<section class="faixa plano" id="plano"><div class="dentro">
+<div><h2>O seu plano, hora a hora</h2><p class="lead">É um ponto de partida. Troque a música, retire o que não quer e envie. Respondemos com uma proposta.</p><ol class="linhas" id="linhas"></ol></div>
+<aside class="recibo" aria-label="Resumo do plano">
+<h3>Estimativa para artistas</h3><p class="total" id="total" style="margin-top:12px" aria-live="polite"></p><p class="nota" id="total-n"></p><p class="nota">Valores indicativos. Espaço, produção, comida e bebida têm orçamento próprio.</p>
+<dl><div><dt>Evento</dt><dd id="r-t"></dd></div><div><dt>Pessoas</dt><dd id="r-n"></dd></div><div><dt>Zona</dt><dd id="r-z"></dd></div><div><dt>Ambiente</dt><dd id="r-v"></dd></div></dl>
+<fieldset id="noites" hidden><legend class="rotulo">Quantas noites?</legend><div class="op claro"><label><input type="radio" name="noites" value="5" checked><span>5, em 2 meses</span></label><label><input type="radio" name="noites" value="10"><span>10, em 4 meses</span></label></div></fieldset>
+<div class="campo"><label for="data">Data, se já souber</label><input type="date" id="data"></div>
+<div class="campo"><label for="nome">Nome (opcional)</label><input id="nome" autocomplete="name"></div>
+<div class="campo"><label for="empresa">Empresa ou espaço (opcional)</label><input id="empresa" autocomplete="organization"></div>
+<a class="botao" id="wa" href="https://wa.me/351931119679" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+<div class="acoes"><a id="mail" href="mailto:geral@digitalmoovesagency.com">Enviar por email</a><button type="button" id="pdf">Guardar em PDF</button><button type="button" id="link">Copiar link</button></div>
+<p class="aviso" id="aviso" role="status"></p><p class="nota">Pedir proposta não o compromete a nada.</p>
+</aside></div></section>
+
+<section class="faixa prova"><div class="dentro">
+<div><h2>Trabalhámos com</h2><p class="suave">Projetos da Digital Mooves</p><div class="nomes"><span>Myriad <small>by SANA</small></span><img src="img/indra-logo.svg" alt="Indra Group" width="121" height="26"><span>Henkel</span><span>W <small>Algarve</small></span><span>JAM <small>Hotels</small></span></div></div>
+<div><h2>O percurso do fundador</h2><p class="suave">Casas por onde passou Gustavo Galhardo</p><div class="nomes"><span>JNcQUOI</span><span>Hilton <small>Vilamoura</small></span><span>Pine Cliffs</span><span>Olivier</span><span>Seven <small>Vilamoura</small></span><span>Bliss</span><span>Praia</span><span>Vapor <small>Ancão</small></span><span>LUV <small>Tróia</small></span><span>Radio Hotel</span><span>BBC <small>Belém Bar Café</small></span></div></div>
+</div></section>
+
+<section class="sangra" id="empresas"><figure><img src="img/balance-corporate.webp" alt="Grupo em respiração guiada com auscultadores, ao ar livre" width="896" height="1200" loading="lazy"><figcaption>Imagem do conceito Balance</figcaption></figure>
+<div><h2>Eventos de empresa, prontos a usar</h2><p class="lead">Diga-nos quantas pessoas são e em que data. Tratamos do conceito, do espaço, da produção, da música e da mesa.</p>
+<ul class="lista"><li><h3>Team building</h3><p>Um dia ao ar livre com desporto, dinâmicas de equipa, respiração guiada e mesa partilhada.</p></li><li><h3>Reuniões gerais e lançamentos</h3><p>Um conceito criado para a sua marca, do pórtico de entrada aos materiais.</p></li><li><h3>Festas e jantares</h3><p>Música ao vivo e performers, num espaço único escolhido por nós.</p></li></ul>
+<div class="botoes"><a class="botao" href="#plano" data-ocasiao="team">Montar um team building</a></div></div></section>
+
+<section class="faixa" id="espacos"><div class="dentro"><div class="par" style="align-items:end"><h2>Mais gente no seu espaço, mais vezes</h2><p class="lead" style="margin:0">Para hotéis, rooftops e restaurantes. Somos o seu Head of Experience externo: um só interlocutor para conceito, música, eventos, comunicação e leitura da faturação.</p></div>
+<ul class="passos"><li><h3>Diagnóstico 360</h3><p>Passamos duas semanas no seu espaço. Fica com um plano ordenado pelo impacto na receita.</p><p class="preco">Valor fechado. Se avançar connosco, descontamos este valor.</p><div><a class="botao" href="#contacto" data-area="Consultoria para o meu espaço">Pedir diagnóstico</a></div></li>
+<li><h3>Curadoria Residente</h3><p>Programação, artistas, eventos e comunicação, geridos por nós todos os meses.</p><p class="preco">Valor mensal</p></li>
+<li><h3>Lançamento ou evento assinatura</h3><p>A abertura de uma unidade ou uma data especial.</p><p class="preco">Orçamento próprio</p></li></ul>
+<div class="botoes"><a class="botao linha" href="#plano" data-ocasiao="residencia">Montar noites no meu espaço</a></div></div></section>
+
+<section class="faixa vip escuro" id="vip"><img class="fundo" src="img/rooftop.webp" alt="" width="1400" height="740" loading="lazy"><div class="dentro par"><div><h2>A sua área VIP, do convite à conta</h2><p class="lead">Para clubes, beach clubs e eventos. Tratamos do mapa de mesas, das reservas, da equipa, da porta, do acolhimento e do serviço de garrafa. No fim, fechamos as contas e contactamos os clientes para a data seguinte.</p><div class="botoes"><a class="botao" href="#contacto" data-area="Área VIP">Falar sobre a minha área VIP</a></div></div>
+<ul class="casas vidro fumado" aria-label="Onde já o fizemos"><li>Bliss<small>Vilamoura</small></li><li>Seven<small>Vilamoura</small></li><li>Sasha<small>Portimão</small></li><li>LUV<small>Tróia</small></li><li class="largo">Coliseu dos Recreios<small>Camarotes, Neopop e Fuse</small></li></ul></div></section>
+
+<section class="faixa nevoa" id="conceitos"><div class="dentro"><h2>Conceitos nossos, prontos para o seu espaço</h2>
+<ul class="fotos conceitos"><li><img src="img/music-matters-rooftop.webp" alt="DJ a tocar para um rooftop cheio ao anoitecer, com a ponte ao fundo" width="720" height="960" loading="lazy" style="object-position:50% 70%"><h3>Music Matters</h3><p>Para rooftops. DJ e músicos ao vivo, do pôr do sol à noite.</p></li>
+<li><img src="img/balance-wellness.webp" alt="Aula de yoga na relva ao fim do dia" width="900" height="999" loading="lazy"><h3>Balance Social Garden</h3><p>Para jardins. Wellness, ténis, picnic e música no mesmo dia. Brevemente.</p><p class="suave">Imagem do conceito</p></li>
+<li><img src="img/balance-equipa.webp" alt="Grupo sentado num deck, em pausa de respiração" width="896" height="1200" loading="lazy"><h3>Balance Corporate</h3><p>Para empresas. O bem-estar no centro do dia da equipa.</p><p class="suave">Imagem do conceito</p></li></ul></div></section>
+
+<section class="faixa noite2 escuro" id="projetos"><div class="dentro"><h2>Projetos recentes</h2>
+<ul class="fotos projetos"><li><img src="img/live-act.webp" alt="Banda ao vivo num palco exterior na Palaphita Cascais" width="1400" height="933" loading="lazy"><h3>Frenzy Experience</h3><p class="suave">Fim de semana de wellness na Palaphita Cascais. Produção nossa, com música ao vivo.</p></li>
+<li><img src="img/sunset-mar.webp" alt="Convidados ao pôr do sol com vista para o mar" width="800" height="1067" loading="lazy" style="object-position:50% 78%"><h3>Pôr do sol junto ao mar</h3><p class="suave">Um fim de tarde com vista, copos e conversa.</p></li>
+<li><h3>All Hands Meeting</h3><p class="suave">Indra Group, setembro de 2026. Conceito, entretenimento, pórtico de entrada, materiais com marca e bebidas.</p></li>
+<li><h3>Halloween: The Grand Mystery</h3><p class="suave">Outubro de 2026. Conceito próprio, performers e produção completa.</p></li></ul></div></section>
+
+<section class="faixa noite escuro" id="contacto"><div class="dentro"><div class="par" style="align-items:start"><div><h2>Prefere falar primeiro?</h2><p class="lead">Diga-nos o assunto e envie. O resto combinamos na primeira conversa.</p>
+<p class="lead"><a href="tel:+351931119679">+351 931 119 679</a><br><a href="mailto:geral@digitalmoovesagency.com">geral@digitalmoovesagency.com</a></p>
+<h3 style="margin-top:48px">Mais de 20 anos dentro da operação</h3><p class="suave" style="margin-top:8px">Gustavo Galhardo, Founder e Creative Director, fundou a Digital Mooves em 2024. Traz mais de duas décadas em eventos, hospitalidade, entretenimento e comunicação. Conhecemos a sala, o bar, a cabine e a conta ao fim da noite.</p></div>
+<form class="form" id="rapido"><fieldset><legend>Sobre o que quer falar?</legend><div class="op claro" id="op-area"></div></fieldset>
+<div class="campos"><div class="campo"><label for="q-nome">Nome</label><input id="q-nome" name="q-nome" autocomplete="name"></div><div class="campo"><label for="q-casa">Empresa ou espaço</label><input id="q-casa" name="q-casa" autocomplete="organization"></div><div class="campo todo"><label for="q-nota">Em poucas palavras (opcional)</label><textarea id="q-nota" name="q-nota"></textarea></div></div>
+<div class="botoes"><a class="botao" id="q-wa" href="https://wa.me/351931119679" target="_blank" rel="noopener">Enviar por WhatsApp</a><a class="botao linha" id="q-mail" href="mailto:geral@digitalmoovesagency.com">Enviar por email</a></div></form></div>
+<div class="faq" style="margin-top:clamp(64px,8vw,110px)"><h2 style="margin-bottom:32px">Perguntas frequentes</h2><details><summary>Como é cobrado?</summary><p>Eventos e projetos têm orçamento próprio. O Diagnóstico 360 tem valor fechado. A Curadoria Residente tem um valor mensal. Enviamos a proposta depois da primeira conversa.</p></details><details><summary>Os valores do plano são finais?</summary><p>Não. São valores indicativos para artistas, por atuação. O valor final depende da data, da duração e da deslocação. Espaço, produção, comida e bebida são orçamentados à parte.</p></details><details><summary>Em que zonas trabalham?</summary><p>Lisboa, Cascais e Algarve. Vamos a outros destinos em Portugal sob consulta, sobretudo para eventos e lançamentos.</p></details><details><summary>A Digital Mooves substitui a minha equipa?</summary><p>Não. Trabalhamos com a gestão e com as equipas de sala e de bar, sem o custo fixo de uma contratação sénior.</p></details><details><summary>Tratam dos contratos e da faturação dos artistas?</summary><p>Sim. Disponibilidade, rider técnico, contrato e faturação ficam connosco. O espaço recebe uma única fatura.</p></details><details><summary>Posso pagar em cripto?</summary><p>Sim, com Bitcoin, Ethereum, USDC ou EURC. A proposta é feita em euros. Depois de a aceitar, enviamos por escrito o endereço da carteira, a rede e o valor exato à taxa do dia, válido por um prazo curto. Confirmada a transferência, enviamos a fatura portuguesa em euros, com IVA. Recebemos em carteiras de plataformas autorizadas ao abrigo do regulamento europeu MiCA.</p></details></div></div></section>
+</main>
+<footer class="rodape escuro"><div class="dentro">
+<div><a class="marca" href="index.html"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M1 26L10 3L16 15L22 3L31 26H24L21 16L16 26L11 16L8 26Z" fill="#ff6b4a"/></svg>Digital Mooves</a><p>Eventos corporate, consultoria e entretenimento em Lisboa, Cascais e Algarve.</p><p>Pagamento por transferência bancária ou em cripto (BTC, ETH, USDC, EURC).</p></div>
+<ul><li><a href="index.html#empresas">Empresas</a></li><li><a href="index.html#espacos">Hotéis e restaurantes</a></li><li><a href="index.html#vip">Áreas VIP</a></li><li><a href="artistas.html">Artistas</a></li><li><a href="parcerias.html">Parcerias</a></li></ul>
+<ul><li><a href="https://wa.me/351931119679">WhatsApp +351 931 119 679</a></li><li><a href="mailto:geral@digitalmoovesagency.com">geral@digitalmoovesagency.com</a></li><li><a href="https://www.instagram.com/digital_mooves_agency/">Instagram da agência</a></li><li><a href="https://www.instagram.com/music_matters_lisboa/">Instagram Music Matters</a></li><li><a href="https://www.instagram.com/balancesocial.pt/">Instagram Balance</a></li></ul>
+</div></footer>
+<div class="papel"></div>
+<script src="js/dados.js"></script><script src="js/cena.js"></script><script src="js/vidro.js"></script><script src="js/app.js"></script>
+</body>
+</html>

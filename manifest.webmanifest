@@ -1,0 +1,23 @@
+{
+  "name": "Digital Mooves Agency",
+  "short_name": "Digital Mooves",
+  "description": "Monte o seu evento e peça proposta.",
+  "author": "Gonçalo Duarte",
+  "lang": "pt-PT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "img/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

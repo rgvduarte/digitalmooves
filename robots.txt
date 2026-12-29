@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rgvduarte.github.io/digitalmooves/sitemap.xml
