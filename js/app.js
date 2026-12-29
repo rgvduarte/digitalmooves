@@ -114,7 +114,7 @@
     const tipos = ["Todos", ...new Set(DM.formatos.map(a => a.tipo))];
     $("#f-tipo").innerHTML = radios("tipo", tipos.map(t => [t, t]), "Todos");
     $("#f-mom").innerHTML = radios("mom", [["x", "Todos"], ...Object.entries(DM.momentos).map(([k, m]) => [k, m.nome])], "x");
-    const CEU = { s: ["#f2917c", "#ffd79c"], d: ["#2f2483", "#b5549a"], p: ["#191246", "#43319a"] };
+    const CEU = { s: ["#4a90bf", "#ffc274"], d: ["#0b2f60", "#e8683a"], p: ["#071a34", "#23588c"] };
     const mostra = () => {
       const l = DM.formatos.filter(a => (tipo === "Todos" || a.tipo === tipo) && (mom === "x" || a.m === mom));
       $("#formatos").innerHTML = l.map(a => { const on = P.s.a[a.m] === a.id; return `<li><svg viewBox="700 ${a.cena === "aereo" ? "415 560 285" : "470 560 230"}" style="--a:${CEU[a.m][0]};--b:${CEU[a.m][1]}" aria-hidden="true">${Cena.ato(a.cena)}</svg><div class="c"><h3>${a.nome}</h3><p>${a.som}</p><p class="suave">${a.fmt}, ${a.dur.toLowerCase()}. Para ${{ s: "o pôr do sol", d: "o jantar", p: "a festa" }[a.m]}.</p><p class="v">${gama(a)}</p><button class="botao" type="button" data-id="${a.id}" aria-pressed="${on}">${on ? "Está no plano" : "Pôr no plano"}</button></div></li>`; }).join("") || `<li><div class="c"><h3>Sem formatos com estes filtros</h3><p>Escolha outro momento ou outro tipo.</p></div></li>`;
