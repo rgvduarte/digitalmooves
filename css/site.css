@@ -199,3 +199,5 @@ body{font-size:16.5px}.faixa{padding-block:60px}.prova{padding-block:44px}.lead{
 @media(max-height:500px) and (orientation:landscape){.heroi{min-height:0}.ceu{flex:none;height:350px;min-height:0;padding-top:98px}.texto h1{font-size:46px;max-width:none}.texto p{margin-top:12px}.painel{margin-top:-40px}}
 @media(max-width:640px){.topo .marca{font-size:15px;font-stretch:96%;letter-spacing:0}.barra .vidro{background:rgb(11 31 51/.72)}}
 @media(max-width:350px){.topo .marca{font-size:0;gap:0}.topo .marca svg{width:30px}}
+.curto{display:none}@media(max-width:420px){.topo .longo{display:none}.topo .curto{display:inline}}.topo .marca{flex:none}
+@media(max-width:370px){.topo .marca{font-size:14px;font-stretch:88%}}@media(max-width:350px){.topo .marca{font-size:0}}
