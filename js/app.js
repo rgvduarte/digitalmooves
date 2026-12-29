@@ -51,7 +51,7 @@
       $("#r-t").textContent = o.nome; $("#r-n").textContent = s.n + (s.n >= 500 ? " ou mais" : ""); $("#r-z").textContent = DM.zonas[s.z]; $("#r-v").textContent = DM.ambientes[s.v];
       $("#noites").hidden = !res; $("#total").textContent = T ? gama(T) : "Sem artistas";
       $("#total-n").textContent = T ? (T.n === 1 ? "1 atuação" : T.n + " atuações") + (res ? ", por noite" : "") + ". Acresce IVA à taxa em vigor." : "Escolha um formato no programa para ver a estimativa.";
-      $("#wa").href = DM.wa(texto()); $("#mail").href = DM.mailto("Pedido de proposta: " + o.nome, texto());
+      $("#wa").href = $("#fixa-wa").href = DM.wa(texto()); $("#fixa-t").textContent = T ? gama(T) : "Sem artistas"; $("#mail").href = DM.mailto("Pedido de proposta: " + o.nome, texto());
       papel(); P.guardar();
     };
     const linhas = () => {
@@ -90,6 +90,10 @@
     $$("[data-ocasiao]").forEach(a => a.addEventListener("click", () => { const r = $(`[name=t][value=${a.dataset.ocasiao}]`); r.checked = true; r.dispatchEvent(new Event("input", { bubbles: true })); }));
 
     const o = limites(); tudo();
+    /* barra fixa do telemóvel: aparece depois da cena e sai quando já há um botão de envio à vista */
+    const visto = new Map(), alvos = [$(".heroi"), $(".recibo"), $("#contacto"), $(".rodape")];
+    const olho = new IntersectionObserver(es => { es.forEach(e => visto.set(e.target, e.isIntersecting)); const on = !alvos.some(a => visto.get(a)); $("#fixa").classList.toggle("on", on); $("#fixa").inert = !on; $("#cena").classList.toggle("parada", !visto.get(alvos[0])); });
+    alvos.forEach(a => olho.observe(a));
     /* uma só entrada: o sol põe-se quando a página abre */
     if (calmo) hora(o.abre); else { hora(Math.max(o.de, o.abre - 2.6)); vai(o.abre, 3200); }
   }

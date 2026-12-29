@@ -52,7 +52,7 @@ const Cena = (() => {
   };
 
   function pessoas(cena, n, ato) {
-    const N = Math.round((6 + 44 * Math.sqrt(lim((n - 10) / 490))) * (cena === "respirar" ? .5 : 1)), out = [];
+    const N = Math.round((6 + 44 * Math.sqrt(lim((n - 10) / 490))) * (cena === "respirar" ? .5 : 1) * (estreito.matches ? .8 : 1)), out = [];
     let s = 11; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
     if (cena === "mesa") {
       const k = Math.min(15, 5 + Math.round(N / 3)), x0 = 720 - k * 32, w = k * 64; let t = "";
@@ -96,6 +96,9 @@ const Cena = (() => {
     return `<path d="M${a} ${y}Q${(a + b) / 2} ${cy} ${b} ${w}" fill="none" stroke="#071a34" stroke-width="2"/>` + Array.from({ length: 9 }, (_, i) => Q((i + .5) / 9)).map(([x, z]) => `<circle class="halo" cx="${x}" cy="${z + 7}" r="15"/><circle class="bolbo" cx="${x}" cy="${z + 7}" r="5"/>`).join("");
   }).join("");
 
+  /* em ecrãs estreitos, a cena centra-se no palco e leva menos figuras, para poupar bateria */
+  const estreito = matchMedia("(max-width: 640px)");
+  const enquadrar = () => { el.querySelector("svg").setAttribute("viewBox", (estreito.matches ? 130 : 0) + " 0 1440 800"); sig = ""; };
   function montar(alvo) {
     el = alvo;
     let s = 5; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
@@ -111,6 +114,7 @@ const Cena = (() => {
       <path d="M0 520H1440M0 543H1440${Array.from({ length: 13 }, (_, i) => `M${i * 120} 518V568`).join("")}" stroke="var(--c3)" stroke-width="4" fill="none"/>
       <g id="postes" stroke="var(--c3)" stroke-width="10" stroke-linecap="round"><path d="M740 580V392M1090 580V392"/></g>
       <g id="gente"></g><path id="noite" d="M0 566H1440V800H0Z" fill="#071a34" pointer-events="none"/><g id="luzes">${luzes}</g></svg>`;
+    enquadrar(); estreito.addEventListener("change", enquadrar);
   }
 
   function pintar(hora, plano) {

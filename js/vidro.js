@@ -1,8 +1,9 @@
 /* Refração do vidro líquido. Autor: Gonçalo Duarte.
    Desenha um mapa de deslocamento com a forma de cada peça e aplica-o ao que está por trás.
-   Só o Chromium aceita filtros SVG em backdrop-filter; os outros ficam com o vidro do CSS. */
+   Só o Chromium aceita filtros SVG em backdrop-filter; os outros ficam com o vidro do CSS.
+   Nos telemóveis fica desligada, para o deslizar ser fluido. */
 {
-  const ok = navigator.userAgentData && navigator.userAgentData.brands.some(b => b.brand === "Chromium") && !matchMedia("(prefers-reduced-transparency: reduce)").matches;
+  const ok = navigator.userAgentData && navigator.userAgentData.brands.some(b => b.brand === "Chromium") && !matchMedia("(pointer: coarse)").matches && !matchMedia("(prefers-reduced-transparency: reduce)").matches;
   if (ok) {
     const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
     svg.setAttribute("class", "lentes"); svg.setAttribute("aria-hidden", "true"); document.body.append(svg);
